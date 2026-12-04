@@ -1,6 +1,6 @@
 # Auto Linting for @logscopeai/logscope
 
-This repository keeps formatting simple: Prettier is the single source of truth, with local scripts in `package.json`, Husky pre-commit integration, and a CI format gate in `.github/format-check.yml`.
+This repository keeps formatting simple: Prettier is the single source of truth, with local scripts in `package.json`, Husky pre-commit integration, and a CI format gate in `.github/workflows/checks.yml`.
 
 ## 1) Prettier as the canonical formatter
 
@@ -54,7 +54,7 @@ npm run format:check
 
 ## 4) CI formatting guard
 
-- Pull requests run `.github/format-check.yml`, which executes:
+- Pull requests run `.github/workflows/checks.yml`, which executes:
   - `npm ci`
   - `npm run format:check`
 - Run `npm run format:check` locally before opening or updating a PR to avoid CI failures.

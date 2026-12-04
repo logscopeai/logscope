@@ -43,12 +43,11 @@ x-api-key: <LOGSCOPE_API_KEY>
 
 ## Local verification workflow (clean checkout)
 
-Run these commands in order:
+`npm test` runs the coverage suite. Run these commands in order:
 
 ```bash
 npm ci
 npm test
-npm run test:coverage
 npm run build
 ```
 
